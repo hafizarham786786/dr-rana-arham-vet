@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard | Dr. Rana H. M. Arham Ali (DVM)</title>
+    <title>Admin Dashboard | Dr. Hafiz Muhammad Arham Ali (DVM)</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css/style.css">
     <style>
@@ -175,7 +175,7 @@
         <div class="admin-top-nav">
             <div>
                 <h1>Store & Inventory Manager</h1>
-                <p style="color: var(--text-muted); font-size: 0.9rem;">Dr. Rana H. M. Arham Ali • Dedicated Clinical Practice Inventory</p>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Dr. Hafiz Muhammad Arham Ali • Dedicated Clinical Practice Inventory</p>
                 <div style="margin-top: 8px;">
                     <span id="cloudSyncStatus" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; padding: 4px 12px; border-radius: 20px; background: #e0f2fe; color: #0369a1; font-weight: 600;">
                         <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #0284c7;"></span>
@@ -908,6 +908,8 @@
                         canvas.width = width;
                         canvas.height = height;
                         const ctx = canvas.getContext('2d');
+                        ctx.imageSmoothingEnabled = true;
+                        ctx.imageSmoothingQuality = 'high';
                         ctx.drawImage(img, 0, 0, width, height);
 
                         const compressedBase64 = canvas.toDataURL('image/jpeg', quality);
@@ -1059,7 +1061,7 @@
             }
 
             if (fileInput.files && fileInput.files[0]) {
-                compressImageFile(fileInput.files[0], 500, 500, 0.75, (imgData) => {
+                compressImageFile(fileInput.files[0], 1000, 1000, 0.88, (imgData) => {
                     finalizeSave(imgData);
                 });
             } else {

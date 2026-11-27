@@ -3,26 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="pageTitle">Product Details | Dr. Rana H. M. Arham Ali (DVM) Pet Shop</title>
-    <meta name="description" id="metaDescription" content="Authentic veterinary clinical product curated and recommended by Dr. Rana H. M. Arham Ali (DVM, RVMP ISB). Direct WhatsApp orders available.">
+    <title id="pageTitle">Product Details | Dr. Hafiz Muhammad Arham Ali (DVM) Pet Shop</title>
+    <meta name="description" id="metaDescription" content="Authentic veterinary clinical product curated and recommended by Dr. H. M. Arham Ali (DVM, RVMP ISB). Direct WhatsApp orders available.">
 
     <!-- Open Graph (WhatsApp, Facebook, iMessage) -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://hafizarham786786.github.io/dr-rana-arham-vet/shop.html">
-    <meta property="og:title" id="ogTitle" content="Clinical Pet Product • Dr. Rana H. M. Arham Ali (DVM)">
+    <meta property="og:title" id="ogTitle" content="Clinical Pet Product • Dr. H. M. Arham Ali (DVM)">
     <meta property="og:description" id="ogDesc" content="Doctor-approved companion animal nutrition and healthcare supplies.">
-    <meta property="og:image" id="ogImage" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg">
-    <meta property="og:image:secure_url" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg">
+    <meta property="og:image" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg?v=2">
+    <meta property="og:image:secure_url" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg?v=2">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:site_name" content="Dr. Rana H. M. Arham Ali Pet Shop">
+    <meta property="og:site_name" content="Dr. Hafiz Muhammad Arham Ali Pet Shop">
+    <meta name="thumbnail" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg?v=2">
+    <link rel="image_src" href="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg?v=2">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" id="twitterTitle" content="Clinical Pet Product • Dr. Rana H. M. Arham Ali (DVM)">
+    <meta name="twitter:title" id="twitterTitle" content="Clinical Pet Product • Dr. H. M. Arham Ali (DVM)">
     <meta name="twitter:description" id="twitterDesc" content="Doctor-approved companion animal nutrition and healthcare supplies.">
-    <meta name="twitter:image" id="twitterImage" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg">
+    <meta name="twitter:image" id="twitterImage" content="https://hafizarham786786.github.io/dr-rana-arham-vet/preview.jpg?v=2">
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css/style.css">
@@ -50,7 +52,7 @@
             <a href="index.html" class="doctor-brand">
                 <div class="brand-crest">VET</div>
                 <div class="brand-details">
-                    <h2>Dr. Rana H. M. Arham Ali</h2>
+                    <h2>Dr. H. M. Arham Ali</h2>
                     <span>DVM (RVMP ISB) • Clinical Surgery & Diagnostics</span>
                 </div>
             </a>
@@ -182,7 +184,7 @@
         <div class="floating-wa-popup" id="waPopup">
             <div class="wa-popup-header">
                 <div>
-                    <strong style="display:block; font-size: 0.95rem;">Dr. Rana H. M. Arham Ali</strong>
+                    <strong style="display:block; font-size: 0.95rem;">Dr. H. M. Arham Ali</strong>
                     <span style="font-size: 0.78rem; opacity: 0.9;">DVM (RVMP ISB) • Emergency Helpline</span>
                 </div>
                 <button onclick="toggleWaPopup()" style="background:none; border:none; color:#fff; font-size:1.2rem; cursor:pointer;">&times;</button>
@@ -209,7 +211,7 @@
                     <div class="doctor-brand" style="margin-bottom: 14px;">
                         <div class="brand-crest">VET</div>
                         <div class="brand-details">
-                            <h3 style="color: #ffffff; font-size: 1.15rem;">Dr. Rana H. M. Arham Ali</h3>
+                            <h3 style="color: #ffffff; font-size: 1.15rem;">Dr. Hafiz Muhammad Arham Ali</h3>
                             <span style="color: #93c5fd;">DVM (RVMP ISB) • Small Animal Practice</span>
                         </div>
                     </div>
@@ -227,7 +229,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <div>&copy; 2026 Dr. Rana H. M. Arham Ali (DVM). All rights reserved.</div>
+                <div>&copy; 2026 Dr. Hafiz Muhammad Arham Ali (DVM). All rights reserved.</div>
                 <div>Curated Companion Animal Pet Shop & Healthcare Boutique</div>
             </div>
         </div>
@@ -482,14 +484,14 @@
             // Update Page Title, Breadcrumbs & Dynamic Meta Tags
             const categoryLabels = getCategoryLabels();
             const catName = categoryLabels[currentProduct.category] || currentProduct.category;
-            document.getElementById('pageTitle').innerText = `${currentProduct.name} | Dr. Rana Arham Ali Pet Shop`;
+            document.getElementById('pageTitle').innerText = `${currentProduct.name} | Dr. H. M. Arham Ali Pet Shop`;
             document.getElementById('breadcrumbCategory').innerText = catName;
             document.getElementById('breadcrumbTitle').innerText = currentProduct.name;
             document.getElementById('relatedCategoryName').innerText = catName;
 
             const safeDesc = (currentProduct.desc || '').substring(0, 145);
-            document.getElementById('metaDescription').setAttribute('content', `${currentProduct.name} - ${safeDesc}... Clinically vetted by Dr. Rana Arham Ali (DVM).`);
-            document.getElementById('ogTitle').setAttribute('content', `${currentProduct.name} | Dr. Rana Arham Ali Pet Shop`);
+            document.getElementById('metaDescription').setAttribute('content', `${currentProduct.name} - ${safeDesc}... Clinically vetted by Dr. H. M. Arham Ali (DVM).`);
+            document.getElementById('ogTitle').setAttribute('content', `${currentProduct.name} | Dr. H. M. Arham Ali Pet Shop`);
             document.getElementById('ogDesc').setAttribute('content', `${safeDesc}... WhatsApp Orders: +92 336 5024014`);
             if (currentProduct.image) {
                 document.getElementById('ogImage').setAttribute('content', currentProduct.image);
@@ -626,7 +628,7 @@
                     <span class="detail-category-tag">${catName}</span>
                     <h1 class="detail-product-title">${p.name}</h1>
                     <div class="detail-vet-stamp">
-                        <span>✓ Clinically Evaluated & Recommended by Dr. Rana H. M. Arham Ali (DVM)</span>
+                        <span>✓ Clinically Evaluated & Recommended by Dr. Hafiz Muhammad Arham Ali (DVM)</span>
                     </div>
 
                     <div class="detail-price-box">
