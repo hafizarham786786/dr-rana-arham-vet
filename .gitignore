@@ -1,0 +1,4 @@
+*.backup.*
+_previous_clinic_backup/
+.DS_Store
+Thumbs.db
